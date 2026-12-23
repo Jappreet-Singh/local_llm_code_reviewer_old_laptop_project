@@ -106,7 +106,7 @@ Ollama [defaults to a 4k context](https://docs.ollama.com/context-length) with l
 [Environment]::SetEnvironmentVariable("OLLAMA_CONTEXT_LENGTH", "16000", "Machine")
 ```
 
-Restart Ollama, send a request, and run `ollama ps` to check the `CONTEXT` column. A larger context uses more memory and can be slower. A model may also support less than 64,000. On a 16 GB machine you may need a smaller value.
+Restart Ollama, send a request, and run `ollama ps` to check the `CONTEXT` column. A larger context uses more memory and can be slower. A model may also support less than 32,000. On a 16 GB machine you may need a smaller value.
 
 ### 6. Forward the NetBird address to Ollama (old laptop)
 
